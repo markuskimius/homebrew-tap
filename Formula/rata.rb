@@ -1,25 +1,25 @@
 class Rata < Formula
   desc "Start, stop, and monitor long-running services"
   homepage "https://github.com/markuskimius/rata"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/markuskimius/rata/releases/download/v0.2.0/rata-aarch64-apple-darwin.tar.xz"
-      sha256 "ac2e183dbf40fc3174bedfd3b4fac208e4c6c102f014a549647bdcaa22ba94d6"
+      url "https://github.com/markuskimius/rata/releases/download/v0.2.1/rata-aarch64-apple-darwin.tar.xz"
+      sha256 "ac1a4c84b96081dff24c6287412493a0cd75f50c7f41ab976f15a3b52e9aa4cb"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/markuskimius/rata/releases/download/v0.2.0/rata-x86_64-apple-darwin.tar.xz"
-      sha256 "08ceb87ddffa678519b421dbd39eec0fc35745cc08e613dff9a42b059fc5a723"
+      url "https://github.com/markuskimius/rata/releases/download/v0.2.1/rata-x86_64-apple-darwin.tar.xz"
+      sha256 "240fcb712ccdce3c9a5215379a5b003c90b83a9c396bdda1c79481af3deedb57"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/markuskimius/rata/releases/download/v0.2.0/rata-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "cb9f2b0ea1af9aaa94305a52e76f8db60f9f55f56abe3fad3be028234c3b86ad"
+      url "https://github.com/markuskimius/rata/releases/download/v0.2.1/rata-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "fce4c3e097f10e07696d965523a9b944f9349399e5bc4ae45dd65110fd696bfa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/markuskimius/rata/releases/download/v0.2.0/rata-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9b760bb39a94da77fb5c3ec350597b5404b05a14af37dcd9d2e226bce9f33df3"
+      url "https://github.com/markuskimius/rata/releases/download/v0.2.1/rata-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "27f3f1dcd2cc311823e6964b750ad9467281f797f856ff640b77edcfc9b32177"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
