@@ -1,25 +1,25 @@
 class Rata < Formula
   desc "Start, stop, and monitor long-running services"
   homepage "https://github.com/markuskimius/rata"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/markuskimius/rata/releases/download/v0.5.0/rata-aarch64-apple-darwin.tar.xz"
-      sha256 "74524ef2c05b22b54dd2f46049761bb1611c1b42ba2c1b242e0246f1d206b499"
+      url "https://github.com/markuskimius/rata/releases/download/v0.6.0/rata-aarch64-apple-darwin.tar.xz"
+      sha256 "106fdc1a70e56374dff9234df896b0c77acc9fd7d1e6361b4c9364677601ef98"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/markuskimius/rata/releases/download/v0.5.0/rata-x86_64-apple-darwin.tar.xz"
-      sha256 "7e34738ce73e4f684af0a5c43ee388dca611166a3d7a39a2c8b066bf0ceafa94"
+      url "https://github.com/markuskimius/rata/releases/download/v0.6.0/rata-x86_64-apple-darwin.tar.xz"
+      sha256 "71000b105684b292cc219def0d3698e64a7edf03eb6f97993da9be559bac9275"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/markuskimius/rata/releases/download/v0.5.0/rata-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f1da0d2d9064818a3db924728e92fb3b5b52494a538b42e96e593b646d2f923b"
+      url "https://github.com/markuskimius/rata/releases/download/v0.6.0/rata-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f050666d16039a3055583f64500c384be6443f91b1e1afde8797aae29772b7a0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/markuskimius/rata/releases/download/v0.5.0/rata-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "af4ffbf35bf2d8fd398cb393fdaf9ff52572bee1fc5ed90c5f3bb13ca2a47b45"
+      url "https://github.com/markuskimius/rata/releases/download/v0.6.0/rata-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b501e60453153d4ace4960cb4e1868fe23c3f745f721998e47587a3850bbaa99"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
@@ -50,16 +50,16 @@ class Rata < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "rata", "rata-monitor"
+      bin.install "rata", "rata-cron", "rata-monitor"
     end
     if OS.mac? && Hardware::CPU.intel?
-      bin.install "rata", "rata-monitor"
+      bin.install "rata", "rata-cron", "rata-monitor"
     end
     if OS.linux? && Hardware::CPU.arm?
-      bin.install "rata", "rata-monitor"
+      bin.install "rata", "rata-cron", "rata-monitor"
     end
     if OS.linux? && Hardware::CPU.intel?
-      bin.install "rata", "rata-monitor"
+      bin.install "rata", "rata-cron", "rata-monitor"
     end
 
     install_binary_aliases!
