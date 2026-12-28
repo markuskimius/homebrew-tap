@@ -2,28 +2,28 @@
 class RataDev < Formula
   desc "C and C++ library for rata: services, monitor, jobs, REX, and RMP"
   homepage "https://github.com/markuskimius/rata/blob/main/docs/develop/c/getting-started.md"
-  version "0.11.0"
+  version "0.12.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/markuskimius/rata/releases/download/v0.11.0/rata-dev-0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d93b078acc885bf64cce327f356620120500352854378645b39586af3759ccd2"
+      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "93aaf1b50a1e75fdcf3e9c513d07c09bb4d526eaae8ba0d669eeb23e41cc8108"
     end
     on_intel do
-      url "https://github.com/markuskimius/rata/releases/download/v0.11.0/rata-dev-0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "66090d0f35b0d8c3b77a3056365b56684833892751f31915f99dd2927a662b57"
+      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "13836d01a83ccd0a0083a55deb869c495fdf727fa1235086abe2209c79308747"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/markuskimius/rata/releases/download/v0.11.0/rata-dev-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "50de3f910555f015ceef069c00074320d7c9af0bc3fa498fe3de9168aa644774"
+      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "08cdc469aabd51c5edcff0912a43459819ba48bc1b5144120b852d889ae15229"
     end
     on_intel do
-      url "https://github.com/markuskimius/rata/releases/download/v0.11.0/rata-dev-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "5fbf3f6b344b0092238f0b38460e9c6216486616b39677b5ef5dc45ba28eb32b"
+      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7c706b4b47bee8d0c91f3764251d5b3eb22d866c8cb408e5944f76f388f39fca"
     end
   end
 
