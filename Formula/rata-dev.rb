@@ -2,28 +2,28 @@
 class RataDev < Formula
   desc "C and C++ library for rata: services, monitor, jobs, REX, and RMP"
   homepage "https://github.com/markuskimius/rata/blob/main/docs/develop/c/getting-started.md"
-  version "0.12.0"
+  version "0.13.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "93aaf1b50a1e75fdcf3e9c513d07c09bb4d526eaae8ba0d669eeb23e41cc8108"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8988719d2406ff881694ba8f37942acdd4a494820e9a31be2a43964a74d622c4"
     end
     on_intel do
-      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-x86_64-apple-darwin.tar.gz"
-      sha256 "13836d01a83ccd0a0083a55deb869c495fdf727fa1235086abe2209c79308747"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5b1a9d4be1951ff164c5f066c3f9f484f303ad51b7a585e4afd6c79718e54412"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "08cdc469aabd51c5edcff0912a43459819ba48bc1b5144120b852d889ae15229"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a7bbe8693cc8e876553adef647654fc28ac113acbb97ddadeca9780f2ae6a2bc"
     end
     on_intel do
-      url "https://github.com/markuskimius/rata/releases/download/v0.12.0/rata-dev-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7c706b4b47bee8d0c91f3764251d5b3eb22d866c8cb408e5944f76f388f39fca"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b52b1ade56e8fcc6d025928e2c712cdb96e65fdaf48480b53fe7bd859e8e294f"
     end
   end
 
