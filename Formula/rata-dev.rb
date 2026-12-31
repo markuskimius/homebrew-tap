@@ -2,28 +2,28 @@
 class RataDev < Formula
   desc "C and C++ library for rata: services, monitor, jobs, REX, and RMP"
   homepage "https://github.com/markuskimius/rata/blob/main/docs/develop/c/getting-started.md"
-  version "0.13.0"
+  version "0.13.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8988719d2406ff881694ba8f37942acdd4a494820e9a31be2a43964a74d622c4"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.1/rata-dev-0.13.1-aarch64-apple-darwin.tar.gz"
+      sha256 "0a5947b569ba2d941a59e4d1534cf7f15d20e02119f1a561cf173c0b9a44ee9e"
     end
     on_intel do
-      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5b1a9d4be1951ff164c5f066c3f9f484f303ad51b7a585e4afd6c79718e54412"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.1/rata-dev-0.13.1-x86_64-apple-darwin.tar.gz"
+      sha256 "e50b493087aaff196bd345e9903dd35d4ef4ea698f30fea311e9114074d073ad"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a7bbe8693cc8e876553adef647654fc28ac113acbb97ddadeca9780f2ae6a2bc"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.1/rata-dev-0.13.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c15130b936cb937f73afc3918985e8028bf72560fcdc9665e6a3ec7d1fcedeb8"
     end
     on_intel do
-      url "https://github.com/markuskimius/rata/releases/download/v0.13.0/rata-dev-0.13.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b52b1ade56e8fcc6d025928e2c712cdb96e65fdaf48480b53fe7bd859e8e294f"
+      url "https://github.com/markuskimius/rata/releases/download/v0.13.1/rata-dev-0.13.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "33d1c38472ce398067c53e248229605e8a63f13b830fb6c9d3b16fdf55627e26"
     end
   end
 
